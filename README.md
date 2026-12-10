@@ -62,10 +62,7 @@ dagger call review dry-run --base-ref=main --target-ref=feat1  | tee ./.temp/dry
 ## Perform a Code Review
 
 ```sh
-<<<<<<< HEAD
-dagger call review dry-run --base-ref=main --target-ref=feat1 > ./.temp/code-review.md
-```
-=======
+dagger call review dry-run --base-ref=main --target-ref=feat1 | tee ./.temp/dry-run.md
+
 dagger call review code-review --base-ref=main --target-ref=feat1 | tee ./.temp/code-review.md
 ```
->>>>>>> main
