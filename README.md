@@ -34,11 +34,11 @@ The `dry-run` function renders the final model call inputs without executing a r
 * **Review Input JSON:** - Performs a `git diff` between the two references provided and formats into a JSON object for the model to consume.
 
 ```sh
-dagger call review dry-run --base-ref=main --target-ref=feat1
+dagger call review dry-run --base-ref=main --target-ref=feat1  | tee ./.temp/dry-run.md
 ```
 
 ## Perform a Code Review
 
 ```sh
-dagger call review dry-run --base-ref=main --target-ref=feat1 > ./.temp/code-review.md
+dagger call review code-review --base-ref=main --target-ref=feat1 | tee ./.temp/code-review.md
 ```
