@@ -1,3 +1,5 @@
+.temp/
+.envrc.private
 task-data.json
 .venv/
 __pycache__/
