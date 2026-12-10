@@ -44,7 +44,6 @@ uv run tasks list --pending-only
 ```sh
 # CLI Help
 dagger call review -h
-
 ```
 
 The `dry-run` function renders the final model call inputs without executing a review.  The command will collect the following information used to initiate a review and displays it to the user for review.
